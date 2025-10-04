@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
-import styles from './control-panel.module.css';
 import { debounce } from '../../utils';
+import styles from './main-control-panel.module.css';
 
-export const ControlPanel = ({
+export const MainControlPanel = ({
 	onTodoAdd,
 	searchPhrase,
 	setSearchPhrase,
@@ -44,9 +44,7 @@ export const ControlPanel = ({
 				checked={isSortingEnable}
 				onChange={onSortingChange}
 			/>
-			<button className={styles.addButton} onClick={onTodoAdd}>
-				Добавить
-			</button>
+			<button onClick={onTodoAdd}>Добавить</button>
 		</div>
 	);
 };

@@ -1,2 +1,1 @@
-export * from './todo/todo.jsx';
-export * from './control-panel/control-panel.jsx';
+export * from './main-control-panel/main-control-panel.jsx';

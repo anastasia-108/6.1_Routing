@@ -2,6 +2,8 @@
 	display: flex;
 	padding: 5px;
 	border-bottom: 1px solid grey;
+	height: 100px;
+	width: auto;
 }
 
 .todoTitle {

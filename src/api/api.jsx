@@ -3,6 +3,9 @@ export const fetchServer = (method, { id, ...payload } = {}) => {
 	let options = {
 		method,
 	};
+	if (method === 'GET' && id) {
+		URL += `/${id}`;
+	}
 	if (method === 'POST' || method === 'PUT') {
 		options.headers = { 'Content-Type': 'application/json' };
 		options.body = JSON.stringify(payload);
@@ -24,4 +27,6 @@ export const readTodos = () => fetchServer('GET');
 
 export const updateTodo = (updatedTodo) => fetchServer('PUT', { ...updatedTodo });
 
-export const deleteTodo = (todoId) => fetchServer('DELETE', { id: todoId });
+export const deleteTodo = (id) => fetchServer('DELETE', { id });
+
+export const readTodo = (id) => fetchServer('GET', { id });
